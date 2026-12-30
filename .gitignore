@@ -1,0 +1,22 @@
+# Environment secrets
+.env
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE / OS / Temp / Archives
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+data/
+certs/

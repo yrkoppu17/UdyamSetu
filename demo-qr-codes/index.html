@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UdyamSetu Demo QR Codes</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f4f6f9; color: #102a43; margin: 0; padding: 24px; }
+    header { max-width: 1040px; margin: 0 auto 20px; }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .hint { color: #486581; font-size: 14px; line-height: 1.5; margin: 0; }
+    .grid { max-width: 1040px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+    .card { background: #fff; border: 1px solid #d9e2ec; border-radius: 12px; padding: 16px; text-align: center; break-inside: avoid; }
+    .card.unknown { border-style: dashed; border-color: #0f766e; }
+    .card img { width: 200px; height: 200px; image-rendering: pixelated; display: block; margin: 0 auto 10px; }
+    .card h2 { font-size: 15px; margin: 0 0 6px; }
+    .code { font-family: ui-monospace, monospace; font-size: 13px; font-weight: 700; background: #f0f4f8; padding: 4px 8px; border-radius: 6px; display: inline-block; margin-bottom: 6px; }
+    .card p { margin: 0; font-size: 12.5px; color: #486581; }
+    @media print {
+      body { background: #fff; padding: 8px; }
+      .grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UdyamSetu — Demo QR Codes</h1>
+    <p class="hint">
+      Open <strong>Inventory → Scan Barcode</strong> in UdyamSetu (on PC or on your phone via <code>start-phone.bat</code>) and scan any QR code below.
+      Known codes match pre-linked demo items for <strong>Stock In / Stock Out</strong> and update the website live (an open Inventory tab auto-refreshes every ~3.5s).
+      Dashed unlinked codes let you test <strong>Link to existing item</strong> or <strong>Create New Item</strong>.
+    </p>
+  </header>
+  <main class="grid">
+    <div class="card known">
+      <img src="PKG-001-Packaging-Material.png" alt="UDYAM-PKG-001" />
+      <h2>PKG-001 · Packaging Material</h2>
+      <div class="code">UDYAM-PKG-001</div>
+      <p>Apex Packaging (Ravi Kumar) — 850 units, 100 reserved, 500 shared</p>
+    </div>
+    <div class="card known">
+      <img src="PKG-002-Kraft-Liner-Rolls.png" alt="UDYAM-PKG-002" />
+      <h2>PKG-002 · Kraft Liner Rolls (180 GSM)</h2>
+      <div class="code">UDYAM-PKG-002</div>
+      <p>Apex Packaging (Ravi Kumar) — 42 rolls, 12 shared</p>
+    </div>
+    <div class="card known">
+      <img src="PKG-003-BOPP-Packing-Tape.png" alt="UDYAM-PKG-003" />
+      <h2>PKG-003 · BOPP Packing Tape (72mm)</h2>
+      <div class="code">UDYAM-PKG-003</div>
+      <p>Apex Packaging (Ravi Kumar) — 320 rolls, Private</p>
+    </div>
+    <div class="card known">
+      <img src="PKG-004-Industrial-Starch-Adhesive.png" alt="UDYAM-PKG-004" />
+      <h2>PKG-004 · Industrial Starch Adhesive</h2>
+      <div class="code">UDYAM-PKG-004</div>
+      <p>Apex Packaging (Ravi Kumar) — 45 kg, Low Stock</p>
+    </div>
+    <div class="card known">
+      <img src="STL-001-Steel-Components.png" alt="UDYAM-STL-001" />
+      <h2>STL-001 · Steel Components</h2>
+      <div class="code">UDYAM-STL-001</div>
+      <p>Metro Components (Sana Fatima) — 450 kg, 200 shared</p>
+    </div>
+    <div class="card known">
+      <img src="PLS-001-Plastic-Raw-Material.png" alt="UDYAM-PLS-001" />
+      <h2>PLS-001 · Plastic Raw Material</h2>
+      <div class="code">UDYAM-PLS-001</div>
+      <p>Greenfield Mfg (Anil Reddy) — 620 kg, 300 shared</p>
+    </div>
+    <div class="card unknown">
+      <img src="UNKNOWN-NEW-01.png" alt="UDYAM-NEW-DEMO-01" />
+      <h2>Unlinked Demo Code 1</h2>
+      <div class="code">UDYAM-NEW-DEMO-01</div>
+      <p>Test linking to an existing item or creating a new one</p>
+    </div>
+    <div class="card unknown">
+      <img src="UNKNOWN-NEW-02.png" alt="UDYAM-NEW-DEMO-02" />
+      <h2>Unlinked Demo Code 2</h2>
+      <div class="code">UDYAM-NEW-DEMO-02</div>
+      <p>Test linking to an existing item or creating a new one</p>
+    </div>
+  </main>
+</body>
+</html>
